@@ -1,7 +1,7 @@
 [Home]()
 * [项目介绍]()
   * [快速上手]()
-  * [协作方式]()
+  * [协作方式](https://github.com/706YouthSpace/platform/wiki/%E5%8D%8F%E4%BD%9C%E6%96%B9%E5%BC%8F)
     * [工具一]()
     * [工具二]()
 
