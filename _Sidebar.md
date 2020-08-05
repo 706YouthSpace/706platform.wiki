@@ -3,7 +3,7 @@
   - [快速上手]()
   - [协作方式](https://github.com/706YouthSpace/platform/wiki/%E5%8D%8F%E4%BD%9C%E6%96%B9%E5%BC%8F)
     - [Github]()
-    - [Axure&蓝湖]()
+    - [Axure & Lanhu]()
     - [石墨文档]()
     - [网盘]()
   - [开发进度]()
