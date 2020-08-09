@@ -8,7 +8,7 @@
     - [网盘]()
   - [Roadmap](https://github.com/706YouthSpace/706Platform/wiki/Roadmap)
   - [开发进度]()
-  - [会议记录]()
+  - [会议记录](https://github.com/706YouthSpace/706platform/wiki/MeetLog)
 
 
 
