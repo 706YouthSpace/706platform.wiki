@@ -7,8 +7,8 @@
     - [Axure & Lanhu]()
     - [石墨文档]()
     - [网盘]()
-  - [Roadmap(外链)](https://github.com/706YouthSpace/706Platform/wiki/Roadmap)
-  - [开发进度(外链)]()
+  - [Roadmap (外链)](https://github.com/706YouthSpace/706Platform/wiki/Roadmap)
+  - [开发进度 (外链)]()
   - [会议记录](https://github.com/706YouthSpace/706platform/wiki/MeetLog)
 
 
