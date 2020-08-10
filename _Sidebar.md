@@ -1,5 +1,6 @@
 [Home]()
-- [项目介绍](https://github.com/706YouthSpace/706platform/wiki/Introduce)
+- [组织介绍]()
+- [项目介绍](https://github.com/706YouthSpace/706platform/wiki/AboutProject)
   - [快速上手]()
   - [协作方式](https://github.com/706YouthSpace/platform/wiki/Collaboration)
     - [Github]()
