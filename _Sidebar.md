@@ -1,4 +1,4 @@
-[Home]()
+[主页](https://github.com/706YouthSpace/706platform/wiki)
 - [706青年空间]()
 - [项目介绍](https://github.com/706YouthSpace/706platform/wiki/AboutProject)
   - [快速上手]()
