@@ -9,7 +9,7 @@
     - [网盘](https://github.com/706YouthSpace/706platform/wiki/About-Cloud-Disk)
   - [Roadmap (外链)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/Y9X4l)
   - [开发进度 (外链)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/D91uE)
-  - [会议记录](https://github.com/706YouthSpace/706platform/wiki/MeetLog)
+  - [会议记录 (外链)](https://shimo.im/docs/N2A1MEYDErsROxAD)
 
 
 
