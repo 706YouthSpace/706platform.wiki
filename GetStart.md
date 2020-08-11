@@ -1,4 +1,4 @@
-# 快速上手
+# 如何参与
 
 706线上平台项目分为3个repo：
 - [706platform](https://github.com/706YouthSpace/706platform) 存放文档/资源/issue/wiki
