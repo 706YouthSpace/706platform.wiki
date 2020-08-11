@@ -7,8 +7,8 @@
     - [PS & Axure & Lanhu](https://github.com/706YouthSpace/706platform/wiki/About-PS-Axure-Lanhu)
     - [石墨文档](https://github.com/706YouthSpace/706platform/wiki/About-Shimo-Doc)
     - [网盘](https://github.com/706YouthSpace/706platform/wiki/About-Cloud-Disk)
-  - [Roadmap (外链)](https://github.com/706YouthSpace/706Platform/wiki/Roadmap)
-  - [开发进度 (外链)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9)
+  - [Roadmap (外链)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/Y9X4l)
+  - [开发进度 (外链)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/D91uE)
   - [会议记录](https://github.com/706YouthSpace/706platform/wiki/MeetLog)
 
 
