@@ -20,6 +20,7 @@
   - [活动模块](https://github.com/706YouthSpace/706Platform/wiki/Activity-Module)
   - [居住模块](https://github.com/706YouthSpace/706platform/wiki/Live-Module)
   - [用户系统](https://github.com/706YouthSpace/706platform/wiki/User-Module)
+  - [管理后台](https://github.com/706YouthSpace/706platform/wiki/Management)
   - [FAQ](https://github.com/706YouthSpace/706platform/wiki/Project-Design-FAQ)
 
 - [技术文档](https://github.com/706YouthSpace/706platform/wiki/Technical-Document)
