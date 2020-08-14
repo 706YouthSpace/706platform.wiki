@@ -7,9 +7,9 @@
     - [PS & Axure & Lanhu](https://github.com/706YouthSpace/706platform/wiki/About-PS-Axure-Lanhu)
     - [石墨文档](https://github.com/706YouthSpace/706platform/wiki/About-Shimo-Doc)
     - [网盘](https://github.com/706YouthSpace/706platform/wiki/About-Cloud-Disk)
-  - [Roadmap (外链)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/Y9X4l)
-  - [开发进度 (外链)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/D91uE)
-  - [会议记录 (外链)](https://shimo.im/docs/N2A1MEYDErsROxAD)
+  - [Roadmap (石墨)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/Y9X4l)
+  - [开发进度 (石墨)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/D91uE)
+  - [会议记录 (石墨)](https://shimo.im/docs/N2A1MEYDErsROxAD)
 
 
 
@@ -24,5 +24,7 @@
   - [FAQ](https://github.com/706YouthSpace/706platform/wiki/Project-Design-FAQ)
 
 - [技术文档](https://github.com/706YouthSpace/706platform/wiki/Technical-Document)
+- [后端代码库(外链)](https://github.com/706YouthSpace/706platform-backend)
+- [前端代码库(外链)](https://github.com/706YouthSpace/706platform-frontend)
 
 - [联系人](https://github.com/706YouthSpace/706platform/wiki/Contact)
