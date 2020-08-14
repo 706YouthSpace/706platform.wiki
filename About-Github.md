@@ -14,6 +14,8 @@
 - Code部分并不存放实际的工程代码，主要用于存放Photoshop/Axure/Sketch工程文件，以及常用的设计素材。
 - Issues是讨论项目细节以及安排工作的地方，每一个具有探讨价值的话题都会以一个issue的形式展开
 - Wiki是存放项目所有文档资料的地方，此处的资源目录会链接所有相关资料（建议加入收藏）
+设计师以及智囊团成员仅需关注此仓库的内容即可。
+关于设计师协作的具体规则，请参见下一节：[PS & Axure & Lanhu](https://github.com/706YouthSpace/706platform/wiki/About-PS-Axure-Lanhu)
 
 ### 前后端代码仓库
 关于代码的介绍，会记录在各自的仓库文档以及代码注释中。  
