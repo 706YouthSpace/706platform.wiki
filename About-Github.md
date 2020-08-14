@@ -1,7 +1,8 @@
 # Github使用说明
 
 本项目所有相关的资料都以公开的形式存储在github上。  
-如果你此前没有使用过github，请先在B站学习一下github的基础用法。
+如果你此前没有使用过github，请先在B站学习一下github的基础用法。  
+至少掌握如何 pull/commit/push 三个基本操作，程序员还要求掌握branch的相关用法。
 
 706线上平台项目分为3个Repository：
 - [706platform](https://github.com/706YouthSpace/706platform) 存放资源/issue/wiki
