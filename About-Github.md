@@ -20,4 +20,4 @@
 
 ### 前后端代码仓库
 关于代码的介绍，会记录在各自的仓库文档以及代码注释中。  
-在贡献代码之前，一要阅读：[提交代码的规范](https://github.com/706YouthSpace/706platform-backend/blob/master/CONTRIBUTING.md)
+在贡献代码之前，请先阅读：[提交代码的规范](https://github.com/706YouthSpace/706platform-backend/blob/master/CONTRIBUTING.md)
