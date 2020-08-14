@@ -1,1 +1,24 @@
 # PS、Axure、蓝湖 使用说明
+
+欢迎平面设计师、UI设计师参与本项目!  
+在本项目中，我们使用到了以下工具：
+- Axure，用于制作平台的原型图，供平面设计师参考功能布局
+- PS/Sketch，用于制作各个界面的最终效果图
+- 蓝湖，用于对界面效果图进行切图，并向前端工程师提交设计元素及图片素材
+
+Axure
+---
+我们使用的是 Axure RP 9 （注意：不兼容8.x版本）  
+Axure工程文件存放于 [706platform/resource/axure]() 文件夹下。  
+**注意：** 仓库中的Axure工程文件仅用于项目定期备份，协同编辑时我们采用Axure自带的云协作功能。  
+#### 使用方法如下：
+- 注册Axure账号（请勿使用qq邮箱注册，否则无法被邀请进入Team）
+- 加入Team：向项目管理员（当前是窦月汐）提供Axure账号，等待其把你加入Axure项目中，成功后能在https://app.axure.cloud/ 看到通知
+- 启动Axure RP 9软件，登录账号，点击菜单 <kbd> Team </kbd> -> <kbd>Get and Open Team Project</kbd> -> <kbd> Select from Cloud </kbd>
+选择 _Workspaces/706青年空间/706platform_ 工程文件  
+
+首次打开时会自动同步全部内容，需要一些时间。  
+当要开始编辑之前，请先手动执行一次云端同步<kbd> Team </kbd> -> <kbd> Get All Changes from Team Directory </kbd>   
+然后<kbd> Check out </kbd> 你准备编辑的页面  
+**注意：** 当某人check out之后，页面将会锁住，其他人将无法编辑这个页面，因此请在完成编辑时<kbd> Check in </kbd>，以解锁。  
+如果尝试check out其他人已经锁住的页面，将会收到提示，如果继续执行，将会造成版本冲突。请谨慎操作。
