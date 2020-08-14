@@ -9,7 +9,7 @@
 Axure
 ---
 我们使用的是 Axure RP 9 （注意：不兼容8.x版本）  
-Axure工程文件存放于 [706platform/resource/axure]() 文件夹下。  
+Axure工程文件存放于 [706platform/resource/axure](https://github.com/706YouthSpace/706platform/tree/master/resource/axure) 文件夹下。  
 **注意：** 仓库中的Axure工程文件仅用于项目定期备份，协同编辑时我们采用Axure自带的云协作功能。  
 #### 使用方法如下：
 - 注册Axure账号（请勿使用qq邮箱注册，否则无法被邀请进入Team）
@@ -25,8 +25,21 @@ Axure工程文件存放于 [706platform/resource/axure]() 文件夹下。
 
 #### 协同编辑公约：
 - 开始编辑前，阅读Page1：工程规范
-- 结束编辑时 Check in Everything 
+- 结束编辑时 Check in Everything ，并备注修改了什么内容
 - 为每个元素命名，整合到合适的Group里
 
 PS & Sketch
 ---
+Photoshop和Sketch工程文件存放于 [706platform/resource/psd](https://github.com/706YouthSpace/706platform/tree/master/resource/psd) 文件夹下。  
+.psd和.sketch文件用github来管理版本，在开始编辑之前，pull一下最新版本，结束编辑时commit + push 到云端  
+如果push时发现冲突，请先把自己本地的文件另存一份，再pull他人的版本，然后手动对比合并修改的内容。  
+尽量提前约定好各自负责的工程文件，不要产生版本冲突。  
+
+#### 协同编辑公约：
+- 开始编辑前，pull最新版本
+- 结束编辑时，commit + push，并备注修改了什么内容
+- 为每个图层命名，做好图层管理
+
+蓝湖
+---
+待补充
