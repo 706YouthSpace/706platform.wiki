@@ -24,7 +24,7 @@
   - [FAQ](https://github.com/706YouthSpace/706platform/wiki/Project-Design-FAQ)
 
 - [技术文档](https://github.com/706YouthSpace/706platform/wiki/Technical-Document)
-- [后端代码库(外链)](https://github.com/706YouthSpace/706platform-backend)
-- [前端代码库(外链)](https://github.com/706YouthSpace/706platform-frontend)
+- [后端代码库（外链）](https://github.com/706YouthSpace/706platform-backend)
+- [前端代码库（外链）](https://github.com/706YouthSpace/706platform-frontend)
 
 - [联系人](https://github.com/706YouthSpace/706platform/wiki/Contact)
