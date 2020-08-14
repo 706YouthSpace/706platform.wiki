@@ -21,4 +21,12 @@ Axure工程文件存放于 [706platform/resource/axure]() 文件夹下。
 当要开始编辑之前，请先手动执行一次云端同步<kbd> Team </kbd> -> <kbd> Get All Changes from Team Directory </kbd>   
 然后<kbd> Check out </kbd> 你准备编辑的页面  
 **注意：** 当某人check out之后，页面将会锁住，其他人将无法编辑这个页面，因此请在完成编辑时<kbd> Check in </kbd>，以解锁。  
-如果尝试check out其他人已经锁住的页面，将会收到提示，如果继续执行，将会造成版本冲突。请谨慎操作。
+如果尝试check out其他人已经锁住的页面，将会收到提示，如果继续执行，将会造成版本冲突。请谨慎操作。  
+
+#### 协同编辑公约：
+- 开始编辑前，阅读Page1：工程规范
+- 结束编辑时 Check in Everything 
+- 为每个元素命名，整合到合适的Group里
+
+PS & Sketch
+---
