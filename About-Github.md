@@ -2,7 +2,8 @@
 
 本项目所有相关的资料都以公开的形式存储在github上。  
 如果你此前没有使用过github，请先在B站学习一下github的基础用法。  
-至少掌握如何 pull/commit/push 三个基本操作，程序员还要求掌握branch的相关用法。
+至少掌握如何 pull/commit/push 三个基本操作，程序员还要求掌握branch的相关用法。  
+**注意：** 建议设计师使用Github Desktop客户端来进行文件管理同步（使用 git 命令行可能会在同步大文件时遇到困难）
 
 706线上平台项目分为3个仓库：
 - [706platform](https://github.com/706YouthSpace/706platform) 存放资源/issue/wiki
