@@ -7,3 +7,5 @@
 
 如果你对我们所做的事业感兴趣，或认同我们的理念，由衷地欢迎你加入开发者团队，来实现我们共同的理想!  
 
+![团队](https://github.com/706YouthSpace/706platform/blob/master/resource/images/706%E5%88%9B%E5%A7%8B%E4%BA%BA.jpg)
+
