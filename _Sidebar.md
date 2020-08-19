@@ -28,3 +28,4 @@
   - [前端代码库（外链）](https://github.com/706YouthSpace/706platform-frontend)
 
 - [联系人](https://github.com/706YouthSpace/706platform/wiki/Contact)
+- [评论&留言（石墨）](https://shimo.im/docs/473QyYmQ2ZF0Vw3w/)
