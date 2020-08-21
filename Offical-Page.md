@@ -9,7 +9,7 @@ slogan
 - Facebook  https://www.facebook.com/706youthspace/
 - Github   https://github.com/706YouthSpace/706platform/wiki
 - youtube   https://www.youtube.com/channel/UCh46gXizovivMGx51FZAPOA
-- Bilibili    https://space.bilibili.com/515022244?from=search&seid=15597285507512075484
+- Bilibili    https://space.bilibili.com/515022244
 
 青年空间介绍
 ---
