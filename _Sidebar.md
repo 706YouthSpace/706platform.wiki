@@ -8,7 +8,7 @@
     - [石墨文档](https://github.com/706YouthSpace/706platform/wiki/About-Shimo-Doc)
     - [网盘](https://github.com/706YouthSpace/706platform/wiki/About-Cloud-Disk)
   - [Roadmap (石墨)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/Y9X4l)
-  - [工作排期表 (石墨)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/WDjv7/)
+  - [工作排期表 (石墨)](https://shimo.im/sheets/DWxHdrhGCTKHHwc9/K0tUs)
   - [会议记录 (石墨)](https://shimo.im/docs/N2A1MEYDErsROxAD)
 
 
