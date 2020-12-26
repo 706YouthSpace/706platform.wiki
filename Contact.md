@@ -3,7 +3,7 @@
 |  ---  |  ---  |  ---  |  ---  |  ---  |  ---  |
 |  706青年空间CEO  |  邬方荣  |    |    |    |    |
 |  现任项目管理员  |  窦月汐  |  Dou_Yuexi  |  douyuexi@qq.com  |  17710041942  |  douyuexi@qq.com  |
-|  现任产品设计师  |    |    |  827658919@qq.com  |    |    |
+|  现任产品设计师  |  窦月汐  |    |    |    |    |
 |  现任后端工程师  |  刘敬思  |  lookis  |  lookisliu@gmail.com  |    |    |
 |  现任后端工程师  |  奥旭强  |  silenceUsmile  |  1677542994@qq.com  |    |    |
 |  现任前端工程师  |  崔凯华  |  cuikaihua1994  |    |    |    |
