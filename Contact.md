@@ -7,7 +7,7 @@
 |  现任后端工程师  |  刘敬思  |  lookis  |  lookisliu@gmail.com  |    |    |
 |  现任后端工程师  |  奥旭强  |  silenceUsmile  |  1677542994@qq.com  |    |    |
 |  现任前端工程师  |  崔凯华  |  cuikaihua1994  |    |    |    |
-|  现任前端工程师  |  刘凡恺  |    |    |    |    |
+|  现任前端工程师  |  刘凡恺  |  monkey23333333  |  monkeybread233@163.com  |    |    |
 |  现任平面设计师  |    |    |    |    |    |
 |    |    |    |    |    |    |
 
